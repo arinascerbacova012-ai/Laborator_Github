@@ -4,3 +4,4 @@
 ## Prototipe Figma
 - Maket : https://www.figma.com/design/AOxGetaSB5tYJ5P1MhNtTw/Untitled?node-id=0-1&t=DCiperqynV6NjJUB-1
 
+<img width="1217" height="561" alt="image" src="https://github.com/user-attachments/assets/f9f67e4d-4c50-4c69-901c-ebd6ac7aa02a" />
