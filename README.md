@@ -4,3 +4,8 @@
 ## Prototipe Figma
 - Maket : https://www.figma.com/design/AOxGetaSB5tYJ5P1MhNtTw/Untitled?node-id=0-1&t=DCiperqynV6NjJUB-1
 
+## Instrucțiuni de utilizare
+1. Accesați linkul către prototipul Figma de mai sus.
+2. Apăsați butonul **Start** pe ecranul principal.
+3. Dați click pe cercul roz în fiecare rundă (**Round 1 – Round 6**) pentru a acumula puncte.
+4. La finalizarea rundelor, ecranul **WIN** va afișa scorul final și opțiunea **Joacă din nou**.
